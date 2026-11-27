@@ -168,4 +168,62 @@ let nbr3=7
 let nbr4=89
 let nbr5=15
 
-for ()
+function getRandomInt(max) {
+    return Math.floor(Math.random() * max);
+}
+
+secretnumber= getRandomInt(10);
+console.log(secretnumber)
+
+for (let l=0; l<=10;l++){
+    if (l==secretnumber){
+        console.log("Trouvé, le nombre secret est",secretnumber)
+}}
+
+let age3=16
+let country3 = "USA"
+
+if (country3=="USA"&& age>=16){
+    console.log("You can drive!")
+}
+let age4 = 16
+let text4 =(age<18)? "Minor":"Adult";
+console.log(text4)
+
+let date = new Date().getDay()
+
+switch (date){
+    case 0:
+        day="Sunday";
+        break;
+    case 1:
+        day="Monday"
+        break;
+    case 2:
+        day = "Tuesday"
+        break;
+    case 3:
+        day = "Wednesday";
+        break;
+    case 4:
+        day = "Thursday";
+        break;
+    case 5:
+        day = "Friday";
+        break;
+    case 6:
+        day="Saturday"
+        break;
+
+}
+
+switch (new Date().getDay()) {
+  case 6:
+    text = "Today is Saturday";
+    break;
+  case 0:
+    text = "Today is Sunday";
+    break;
+  default:
+    text = "Looking forward to the Weekend";
+}
