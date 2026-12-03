@@ -195,35 +195,80 @@ let date = new Date().getDay()
 switch (date){
     case 0:
         day="Sunday";
+        console.log(day);
         break;
     case 1:
-        day="Monday"
+        day="Monday";
+        console.log(day);
         break;
     case 2:
-        day = "Tuesday"
+        day = "Tuesday";
+        console.log(day);
         break;
     case 3:
         day = "Wednesday";
-        break;
+        console.log(day);
+        break
     case 4:
         day = "Thursday";
+        console.log(day);
         break;
     case 5:
         day = "Friday";
+        console.log(day);
         break;
     case 6:
-        day="Saturday"
+        day="Saturday";
+        console.log(day);
         break;
 
 }
 
-switch (new Date().getDay()) {
-  case 6:
-    text = "Today is Saturday";
-    break;
-  case 0:
-    text = "Today is Sunday";
-    break;
-  default:
-    text = "Looking forward to the Weekend";
+let date2= new Date().getDay()
+console.log(date2)
+
+switch (date2) {
+    case 6:
+        text = "Today is Saturday";
+        console.log(text);
+        break;
+    case 0:
+        text = "Today is Sunday";
+        console.log(text);
+        break;
+    default:
+        text = "Looking forward to the Weekend";
+        console.log(text);
+}
+
+switch (new Date().getDay()){
+    case 4:
+    case 5:
+        text="Soon it is Weekend";
+        console.log(text)
+        break;
+    case 0:
+    case 6:
+        text = "It is Weekend";
+        console.log(text)
+        break;
+    default:
+        text = "looking forward to the Weekend"
+        console.log(text)
+
+}
+
+let y =0
+switch (y){
+    case 0:
+        text = "Off"
+        console.log(text)
+        break;
+    case 1:
+        text = "On";
+        console.log(text)
+        break;
+    default:
+        text ="No value found";
+        console.log(text)
 }
