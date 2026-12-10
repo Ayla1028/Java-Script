@@ -1,0 +1,41 @@
+<!DOCTYPE html> 
+
+<html>
+<body>
+
+<h2>Greeting</h2>
+<p id="demo"></p>
+
+<script>
+let hour = 14;
+let isWeekend = false;
+let greeting = "";
+
+// Step 1: choose the greeting
+
+if(hour<=12){
+    greeting="Good morning!";
+    console.log(greeting);
+}else if(12>hour<=18){
+    greeting="Good day";
+    console.log(greeting);
+}else{
+    greeting="good evening";
+    console.log(greeting);
+}
+
+
+// Step 2: choose the day type
+
+let dayType= isWeekend ? "weekend" : "weekday";
+
+console.log(dayType);
+
+// Step 3: show the result
+
+document.getElementById("demo").innerHTML = greeting + " " + dayType;
+
+</script>
+
+</body>
+</html>
