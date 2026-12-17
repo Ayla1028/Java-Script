@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>JavaScript Loops</h1>
+<h2>The for Loop</h2>
+
+<p id="demo"></p>
+<p id="demo2"></p>
+<p id="demo3"></p>
+<p id="demo4"></p>
+<p id="demo5"></p>
+<p id="demo6"></p>
+
+<script>
+const cars = ["BMW", "Volvo", "Saab", "Ford", "Fiat", "Audi"]; //list of all the cars
+
+let text = ""; //the text is empty
+for (let l = 0; l < cars.length; l++) { //the for loop that repeats for every car
+  text += cars[l] + "<br>"; //
+}
+
+document.getElementById("demo").innerHTML = text;
+
+
+const cars2 = ["BMW", "Volvo", "Saab", "Ford"];
+let len = cars2.length;
+
+let text2 = "";
+for (let i = 0; i < len; i++) {
+  text2 += cars2[i]+" ";
+}
+
+document.getElementById("demo2").innerHTML = text2;
+
+const cars3 = ["BMW","Volvo","Saab","Ford"]
+let len3= cars3.length;
+
+let j=2;
+
+let text3 = " ";
+for(;j< len3; j++){
+  text3 +=cars3[j]+"<br>";
+}
+
+document.getElementById("demo3").innerHTML = text3
+
+const cars4=["BMW","Volvo","Saab","Ford"];
+let len4=cars4.length;
+
+let k = 0;
+
+let text4 =" ";
+for(;k<len4;){
+  text4+= cars4[k]+"<br>";
+  k++;
+}
+
+document.getElementById("demo4").innerHTML = text4
+
+
+const cars5=["BMW","Volvo", "Saab","Ford"]
+let len5=cars5.length;
+
+let ayla = 3;
+
+let text5 = " ";
+for(;ayla>=0;){
+  text5 +=cars[ayla]+"<br>";
+  ayla--;
+}
+document.getElementById("demo5").innerHTML = text5
+
+var i = 5;
+
+let i = 5;
+
+for (let i = 0; i < 10; i++) {
+  // some code
+}
+
+// Here i is 5
+
+document.getElementById("demo6").innerHTML = i;
+</script>
+
+</body>
+</html>
